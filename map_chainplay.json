@@ -1,0 +1,12 @@
+{
+  "rank": "td:nth-child(2) p",
+  "name": "td:nth-child(3) p.font-medium",
+  "ticker": "td:nth-child(3) small",
+  "blockchains": "td:nth-child(4)", 
+  "genre": "td:nth-child(5) a",
+  "platforms": "td:nth-child(6)",
+  "price_usd": "td:nth-child(7)",
+  "change_24h_pct": "td:nth-child(8)",
+  "volume_usd": "td:nth-child(9)",
+  "market_cap_usd": "td:nth-child(10)"
+}
